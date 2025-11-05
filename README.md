@@ -5,6 +5,10 @@ Token usage tracker for OpenAI, Claude, and Gemini APIs with **MCP (Model Contex
 [![npm version](https://badge.fury.io/js/llm-token-tracker.svg)](https://www.npmjs.com/package/llm-token-tracker)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
+<a href="https://glama.ai/mcp/servers/@wn01011/llm-token-tracker">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@wn01011/llm-token-tracker/badge" alt="llm-token-tracker MCP server" />
+</a>
+
 ## ✨ Features
 
 - 🎯 **Simple Integration** - One line to wrap your API client
