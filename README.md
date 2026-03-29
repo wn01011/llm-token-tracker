@@ -291,3 +291,8 @@ For bugs and feature requests, please [create an issue](https://github.com/wn010
 ---
 
 Built with ❤️ for developers who need transparent AI API billing.
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/wn01011-llm-token-tracker).
+
